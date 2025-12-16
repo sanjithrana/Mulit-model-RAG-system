@@ -1,0 +1,10 @@
+numpy
+sentence-transformers
+faiss-cpu
+rank_bm25
+pymupdf
+pillow
+groq
+python-dotenv
+streamlit
+# easyocr  # <-- only if you keep OCR
